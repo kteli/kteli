@@ -6,11 +6,6 @@
 
 ---
 
-🌟 **Awarded UK Global Talent Visa** for exceptional contributions to digital technology  
-🚀 Delivered scalable, cloud-native platforms for healthcare, finance, and enterprise learning—used by Fortune 500 companies like Deloitte and American Express
-
----
-
 ## 👨‍💻 About Me
 
 With 6+ years of experience, I design and deliver robust, secure, and scalable applications in the cloud. My expertise covers event-driven systems, cloud migrations (monolith → microservices, on-prem → AWS), and automating DevOps pipelines for seamless delivery. I’m passionate about building high-impact software that solves real-world problems.
